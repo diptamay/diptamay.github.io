@@ -649,3 +649,16 @@ header img.profile-img {
     header .hero-line { font-size: 21px; margin: 0; }
     header img.profile-img { max-width: 230px; }
 }
+
+/* 8 Dec 2026: keep the top bar on one row at every width */
+@media (min-width:992px) and (max-width:1199px) {
+    .navbar .navbar-brand { font-size: 1.55em !important; }
+    .navbar .navbar-nav > li > a { padding-left: 9px !important; padding-right: 9px !important; font-size: .85em !important; }
+}
+@media (max-width:480px) {
+    .navbar .navbar-brand { font-size: 15px !important; padding-right: 2px !important; }
+    .navbar .btn-social { margin-left: 5px !important; }
+}
+@media (max-width:340px) {
+    .navbar .navbar-brand { font-size: 13px !important; }
+}
